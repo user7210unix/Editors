@@ -1,0 +1,111 @@
+[general]
+live_config_reload = true
+ipc_socket = true
+
+[window]
+startup_mode = "Maximized"
+decorations = "Full"
+decorations_theme_variant = "Dark"
+padding = { x = 14, y = 12 }
+dynamic_padding = true
+opacity = 1.0
+resize_increments = true
+dynamic_title = true
+
+[font]
+size = 13.0
+offset = { x = 0, y = 1 }
+builtin_box_drawing = true
+
+[font.normal]
+family = "Ioskeley Mono"
+style = "Regular"
+
+[font.bold]
+family = "Ioskeley Mono"
+style = "Bold"
+
+[font.italic]
+family = "Ioskeley Mono"
+style = "Italic"
+
+[font.bold_italic]
+family = "Ioskeley Mono"
+style = "Bold Italic"
+
+[colors.primary]
+background = "#181818"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+text = "#181818"
+cursor = "#ff8787"
+
+[colors.vi_mode_cursor]
+text = "#181818"
+cursor = "#66b395"
+
+[colors.selection]
+text = "#dddddd"
+background = "#444444"
+
+[colors.normal]
+black = "#333333"
+red = "#e47474"
+green = "#66b395"
+yellow = "#e2c97e"
+blue = "#7098d4"
+magenta = "#b290ba"
+cyan = "#6ab8c0"
+white = "#dddddd"
+
+[colors.bright]
+black = "#666666"
+red = "#f48484"
+green = "#76c3a5"
+yellow = "#f2d98e"
+blue = "#80a8e4"
+magenta = "#c2a0ca"
+cyan = "#7ac8d0"
+white = "#f6f6f6"
+
+[colors.dim]
+black = "#222222"
+red = "#a94e4e"
+green = "#477f69"
+yellow = "#a58f58"
+blue = "#506d9b"
+magenta = "#806a87"
+cyan = "#4d858b"
+white = "#999999"
+
+[colors.line_indicator]
+foreground = "#181818"
+background = "#66b395"
+
+[cursor]
+blink_interval = 600
+blink_timeout = 0
+unfocused_hollow = true
+thickness = 0.18
+
+[cursor.style]
+shape = "Beam"
+blinking = "On"
+
+[scrolling]
+history = 50000
+multiplier = 3
+
+[terminal]
+osc52 = "OnlyCopy"
+shell = { program = "/usr/bin/zsh", args = ["-l"] }
+
+[mouse]
+hide_when_typing = true
+
+[selection]
+save_to_clipboard = true
+
+[bell]
+duration = 0
