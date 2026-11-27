@@ -1,0 +1,2 @@
+# Editors
+Collection of Configurations
