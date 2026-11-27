@@ -1,0 +1,216 @@
+{
+  //  THEME & ICONS
+  "workbench.colorTheme": "Moegi Black Zen",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "fluent-icons",
+
+  "window.titleBarStyle": "custom",
+  "window.commandCenter": false,
+
+  //  UI TYPOGRAPHY
+  // Experimental VSCodium font customization.
+  "workbench.experimental.fontSize": 13,
+  "workbench.sideBar.experimental.fontFamily": "Plus Jakarta Sans",
+  "workbench.sideBar.experimental.fontSize": 13,
+  "workbench.tabs.experimental.fontFamily": "Plus Jakarta Sans",
+  "workbench.tabs.experimental.fontSize": 13,
+  "workbench.statusBar.experimental.fontFamily": "Plus Jakarta Sans",
+  "workbench.statusBar.experimental.fontSize": 12,
+  "workbench.activityBar.experimental.fontFamily": "Plus Jakarta Sans",
+  "workbench.activityBar.experimental.fontSize": 15,
+  "workbench.bottomPane.experimental.fontFamily": "Plus Jakarta Sans",
+  "workbench.bottomPane.experimental.fontSize": 13,
+
+  //  WORKBENCH
+  "workbench.startupEditor": "none",
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.editor.labelFormat": "short",
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.editor.pinnedTabSizing": "compact",
+  "workbench.editor.closeOnFileDelete": true,
+
+  "workbench.activityBar.location": "default",
+  "workbench.sideBar.location": "left",
+  "workbench.statusBar.visible": true,
+  "workbench.panel.defaultLocation": "bottom",
+  "workbench.panel.opensMaximized": "never",
+  "workbench.tree.indent": 18,
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.tree.enableStickyScroll": true,
+  "workbench.list.smoothScrolling": true,
+  "workbench.hover.delay": 350,
+
+  //  EDITOR FONT
+  "editor.fontFamily": "'Ioskeley Mono', monospace",
+  "editor.fontSize": 16,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 27,
+  "editor.letterSpacing": 0.1,
+  "editor.fontLigatures": false,
+
+  //  SMOOTH EDITING
+  "editor.smoothScrolling": true,
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorStyle": "line",
+  "editor.cursorWidth": 2,
+  "editor.mouseWheelZoom": true,
+  "editor.scrollBeyondLastLine": false,
+  "editor.scrollbar.smoothScroll": true,
+  "editor.scrollbar.vertical": "auto",
+  "editor.scrollbar.horizontal": "auto",
+
+  //  EDITOR PRESENTATION
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "editor.lineNumbers": "relative",
+  "editor.renderLineHighlight": "gutter",
+  "editor.renderWhitespace": "selection",
+  "editor.guides.indentation": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.stickyScroll.enabled": true,
+  "editor.linkedEditing": true,
+  "editor.occurrencesHighlight": "singleFile",
+  "editor.matchBrackets": "always",
+  "editor.colorDecorators": true,
+
+  //  INTELLISENSE
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "on",
+    "strings": "on",
+  },
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.tabCompletion": "on",
+  "editor.inlineSuggest.enabled": true,
+  "editor.parameterHints.enabled": true,
+  "editor.hover.enabled": "on",
+  "editor.hover.delay": 350,
+  "editor.suggest.preview": true,
+  "editor.suggest.showWords": true,
+  "editor.suggest.showSnippets": true,
+  "editor.suggest.localityBonus": true,
+  "editor.suggest.shareSuggestSelections": true,
+  "editor.snippetSuggestions": "inline",
+  "editor.suggest.insertMode": "replace",
+
+  //  JAVASCRIPT & TYPESCRIPT
+  "js/ts.suggest.autoImports": true,
+  "js/ts.suggest.completeFunctionCalls": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+
+  "js/ts.inlayHints.parameterNames.enabled": "literals",
+  "js/ts.inlayHints.parameterTypes.enabled": true,
+  "js/ts.inlayHints.variableTypes.enabled": true,
+  "js/ts.inlayHints.functionLikeReturnTypes.enabled": true,
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+
+  "js/ts.referencesCodeLens.enabled": true,
+  "js/ts.implementationsCodeLens.enabled": true,
+
+  "js/ts.preferences.quoteStyle": "single",
+  "js/ts.preferences.importModuleSpecifier": "short",
+
+  //  EMMET
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.showExpandedAbbreviation": "always",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact",
+  },
+
+  //  FORMATTING
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.autoIndent": "full",
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingQuotes": "always",
+  "editor.autoSurround": "languageDefined",
+
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+
+  //  CODE ACTIONS
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit",
+  },
+
+  //  FILES
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1200,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "explorer.compactFolders": true,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+
+  //  TERMINAL
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.profiles.linux": {
+    "zsh": {
+      "path": "/usr/bin/zsh",
+      "args": ["-l"],
+      "icon": "terminal-linux",
+    },
+  },
+  "terminal.integrated.fontFamily": "'Ioskeley Mono', monospace",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.lineHeight": 1.25,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.scrollback": 10000,
+  "terminal.integrated.minimumContrastRatio": 4.5,
+
+  //  ZEN MODE
+  "zenMode.fullScreen": false,
+  "zenMode.centerLayout": true,
+  "zenMode.hideActivityBar": true,
+  "zenMode.hideStatusBar": true,
+  "zenMode.restore": true,
+  "zenMode.silentNotifications": true,
+
+  //  BREADCRUMBS
+  "breadcrumbs.enabled": true,
+
+  //  GIT
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  //  LIVE SERVER
+  "liveServer.settings.donotShowInfoMsg": true,
+
+  //  PROBLEMS & DEBUG
+  "problems.decorations.enabled": true,
+  "debug.toolBarLocation": "floating",
+
+  //  SECURITY
+  "security.workspace.trust.untrustedFiles": "open",
+}
