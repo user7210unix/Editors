@@ -8,7 +8,6 @@
   "window.commandCenter": false,
 
   //  UI TYPOGRAPHY
-  // Experimental VSCodium font customization.
   "workbench.experimental.fontSize": 13,
   "workbench.sideBar.experimental.fontFamily": "Plus Jakarta Sans",
   "workbench.sideBar.experimental.fontSize": 13,
@@ -65,7 +64,7 @@
   //  EDITOR PRESENTATION
   "editor.minimap.enabled": false,
   "editor.wordWrap": "on",
-  "editor.lineNumbers": "relative",
+  "editor.lineNumbers": "on",
   "editor.renderLineHighlight": "gutter",
   "editor.renderWhitespace": "selection",
   "editor.guides.indentation": true,
